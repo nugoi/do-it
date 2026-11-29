@@ -21,4 +21,5 @@ const ProductCard = ({title, imageUrl, Price}) => {
   );
 };
 
+
 export default ProductCard;

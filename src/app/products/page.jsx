@@ -11,7 +11,6 @@ const ProductPage = async () => {
 
   //client-ის მხარის fetching:
 
-
   return (
     <main className={styles.mainCont}>
       <h1>Products list</h1>
