@@ -17,6 +17,8 @@ const ProductPage = async () => {
       <div className={styles.productListCont}>
         {ParsedData?.map((Product, index, array) => {
           return (
+
+          
             <ProductCard
               title={Product.title}
               imageUrl={Product.image}
@@ -28,5 +30,6 @@ const ProductPage = async () => {
     </main>
   );
 };
+
 
 export default ProductPage;
