@@ -18,7 +18,6 @@ body {
 }
 
 .errorCont {
-  margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -34,5 +33,12 @@ body {
 
 .errorCont button:hover {
   background-color: rgb(114, 58, 58);
-  color: white;
+}
+
+.loaderCont {
+  text-align: center;
+}
+
+.notFoundCont {
+  margin: 0 auto;
 }
