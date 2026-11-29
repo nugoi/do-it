@@ -18,7 +18,7 @@ const ProductPage = async () => {
         {ParsedData?.map((Product, index, array) => {
           return (
 
-            
+          
             <ProductCard
               title={Product.title}
               imageUrl={Product.image}
