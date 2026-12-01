@@ -8,12 +8,12 @@ export default function Home() {
   return (
     <>
       {/* <Header>bugonews</Header> */}
-        <main className={styles.main}>
-          <h1 className={styles.title}>გამარჯობა, {name || "unknown"}</h1>
-          <h2>{isloaded === true ? "ჩატვირთულა" : "არ ჩატვირთულა"}</h2>
-          {3 + 7 * 7}
-          {/* {headerVisible && <Header/>} */}
-        </main>
+      <main className={styles.main}>
+        <h1 className={styles.title}>გამარჯობა, {name || "unknown"}</h1>
+        <h2>{isloaded === true ? "ჩატვირთულა" : "არ ჩატვირთულა"}</h2>
+        {3 + 7 * 7}
+        {/* {headerVisible && <Header/>} */}
+      </main>
     </>
   );
 }

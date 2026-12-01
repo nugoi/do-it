@@ -38,7 +38,7 @@ const linksArray = [
   {
     title: "Products",
     path: "/products",
-  }
+  },
 ];
 
 export default function RootLayout({ children }) {
