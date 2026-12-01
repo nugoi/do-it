@@ -1,0 +1,34 @@
+import { React } from "react";
+import styles from "./page.module.css";
+export const instant = false;
+import Image from "next/image";
+const ProductPage = async ({ params }) => {
+  const { id } = await params;
+
+  const response = await fetch(`http://fakestoreapi.com/products/${id}`);
+  const { title, image, description, price } = await response.json();
+  return (
+    <main className={styles.mainCont}>
+      <div className={styles.productCont}>
+      <div className={styles.imgCont}>
+        <Image 
+        src={image ? image : "/images/placeholder.png"}
+        alt={title} 
+        width={400}
+        height={300}
+        className={styles.productImage}
+        loading={"eager"}
+         />
+      </div>
+      <div className={styles.productInfoCont}>
+        <h2>{title}</h2>
+        <p>{description}</p>
+        <span>{price}$</span>
+      </div>
+    </div>
+
+    </main>
+  );
+};
+
+export default ProductPage;
