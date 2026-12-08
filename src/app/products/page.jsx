@@ -1,34 +1,27 @@
-import React from "react";
-import styles from "@/app/products/page.module.css";
+import React, { Suspense } from "react";
+import styles from "./page.module.css";
 import ProductCard from "@/components/ProductCard/ProductCard";
 
+export const instant = false;
 const ProductPage = async ({ params, searchParams }) => {
-  //  "use cache";
 
   const { category } = await searchParams;
-  const { id } = await params;
-  console.log(category);
-//ჩვენი api ბმული
-  // http://localhost:3000/api/products?category=${category}
-  //სერვერის მხარეს fetching:
 
-  const Products = await fetch(
-    `http://fakestoreapi.com/products`,
-  );
-  const ParsedData = await Products.json();
-
-  //client-ის მხარის fetching:
+  const products = await fetch(`http://localhost:3000/api/products?category=${category}`);
+  const parsedData = await products.json();
 
   return (
     <main className={styles.mainCont}>
-      <h1>Products list </h1>
+      <h1>Product List:</h1>
       <div className={styles.productListCont}>
-        {ParsedData?.map((Product, index, array) => {
+        {parsedData?.map((product, index, array) => {
           return (
             <ProductCard
-              title={Product.title}
-              imageUrl={Product.image}
-              Price={Product.price}
+              key={product.id}
+              title={product.title}
+              id={product.id}
+              imageUrl={product.image}
+              price={product.price}
             />
           );
         })}
