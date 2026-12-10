@@ -7,7 +7,7 @@ const ProductPage = async ({ params, searchParams }) => {
 
   const { category } = await searchParams;
 
-  const products = await fetch(`https://code-it-project.vercel.app/api/products?category=${category}`);
+  const products = await fetch(`https://do-it-code-it.vercel.app/api/products?category=${category}`);
   const parsedData = await products.json();
 
   return (
