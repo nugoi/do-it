@@ -7,8 +7,12 @@ const ProductPage = async ({ params, searchParams }) => {
 
   const { category } = await searchParams;
 
-  const products = await fetch(`https://do-it-code-it.vercel.app/api/products?category=${category}`);
+  const products = await fetch(`https://do-it-rho-six.vercel.app/api/products?category=${category}`);
   const parsedData = await products.json();
+  if (!products.ok){
+    throw new Error(parsedData.message);
+
+  }
 
   return (
     <main className={styles.mainCont}>
