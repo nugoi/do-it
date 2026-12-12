@@ -18,7 +18,7 @@ export async function getAllProductData(category, id) {
     }
 
     console.log("cat:", category);
-    if (category === "undefined" || category === undefined) {
+    if (!category || category === "undefined" || category === undefined) {
       return parsedData;
     }
 
