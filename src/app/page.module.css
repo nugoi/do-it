@@ -1,3 +1,154 @@
-.main {
-    height: 90vh;
+.mainCont {
+  width: 100%;
+  color: #333;
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background: #dfdfdf;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 50px;
+  color: #000000;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.mainBtn {
+  display: inline-block;
+  background: #ffffff;
+  color: #333;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.mainBtn:hover {
+  background: #d4bd00;
+  transform: translateY(-3px);
+}
+
+.feat {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.feat h2,
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #000000;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 260px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.card a {
+  color: #000000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card a:hover {
+  text-decoration: underline;
+}
+
+.about {
+  background: #dfdfdf;
+  text-align: center;
+  padding: 60px 25px;
+}
+
+.about p {
+  max-width: 650px;
+  margin: 0 auto 30px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.aboutBtn {
+  display: inline-block;
+  background: #dbdbdb;
+  color: #000000;
+  padding: 13px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.aboutBtn:hover {
+  background: #d4bd00;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 65px 20px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
+  .features {
+    padding: 40px 20px;
+  }
+
+  .features h2,
+  .about h2 {
+    font-size: 26px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 350px;
+  }
 }

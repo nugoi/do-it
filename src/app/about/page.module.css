@@ -1,0 +1,64 @@
+.mainCont {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  color: #333;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.mainCont h1 {
+  text-align: center;
+  font-size: 42px;
+  color: #000000;
+  margin-bottom: 30px;
+}
+
+.mainCont h2 {
+  font-size: 25px;
+  color: #000000;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 8px;
+}
+
+.mainCont p {
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.mainCont ul {
+  padding-left: 30px;
+  margin-bottom: 20px;
+}
+
+.mainCont li {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.mainCont li::marker {
+  color: #000000;
+}
+
+@media (max-width: 768px) {
+  .mainCont {
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .mainCont h1 {
+    font-size: 32px;
+  }
+
+  .mainCont h2 {
+    font-size: 22px;
+  }
+
+  .mainCont p,
+  .mainCont li {
+    font-size: 15px;
+  }
+}

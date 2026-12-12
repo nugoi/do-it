@@ -1,5 +1,6 @@
 .headerCont {
-    background-color: #f1de0b;
+    font-family: Arial, sans-serif;
+    background-color: #cfcfcf;
     padding: 20px 30px;
     display: flex;
     justify-content: space-between;
@@ -14,6 +15,18 @@
 }
 
 .navItem {
+    color: rgb(150, 27, 27);
+    text-decoration: none;
+}
+
+.navItem:hover {
+    text-decoration: underline;
+    color: rgb(209, 35, 35);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
     color: rgb(150, 27, 27);
     text-decoration: none;
 }

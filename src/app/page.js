@@ -1,19 +1,57 @@
-import Image from "next/image";
 import styles from "./page.module.css";
-import Header from "@/components/Header/Header";
+import Link from "next/link";
+
 export default function Home() {
-  const name = null;
-  const isloaded = false;
-  const headerVisible = false;
   return (
-    <>
-      {/* <Header>bugonews</Header> */}
-      <main className={styles.main}>
-        <h1 className={styles.title}>გამარჯობა, {name || "unknown"}</h1>
-        <h2>{isloaded === true ? "ჩატვირთულა" : "არ ჩატვირთულა"}</h2>
-        {3 + 7 * 7}
-        {/* {headerVisible && <Header/>} */}
-      </main>
-    </>
+    <main className={styles.mainCont}>
+      <section className={styles.hero}>
+        <h1>Welcome to CodeIT</h1>
+        <p>
+          Explore products, manage your tasks, and discover simple web
+          applications.
+        </p>
+        <Link href="/products" className={styles.mainBtn}>
+          Explore Products
+        </Link>
+      </section>
+
+      <section className={styles.feat}>
+        <h2>What Can You Do?</h2>
+
+        <div className={styles.cards}>
+          <div className={styles.card}>
+            <h3>Products</h3>
+            <p>Explore our collection of products and view their details.</p>
+            <Link href="/products">View Products </Link>
+          </div>
+
+          <div className={styles.card}>
+            <h3>Todo App</h3>
+            <p>Organize your daily tasks and keep track of your activities.</p>
+            <Link href="/todo">Open Todo App </Link>
+          </div>
+
+          <div className={styles.card}>
+            <h3>CRUD</h3>
+            <p>
+              Create, update and delete products using our management system.
+            </p>
+            <Link href="/crud">Manage Products</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.about}>
+        <h2>Why CodeIT?</h2>
+        <p>
+          CodeIT is a web development project built with React and Next.js. Our
+          goal is to demonstrate modern web technologies through practical and
+          interactive features.
+        </p>
+        <Link href="/about" className={styles.aboutBtn}>
+          Learn More About Us
+        </Link>
+      </section>
+    </main>
   );
 }
