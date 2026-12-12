@@ -11,8 +11,11 @@ const Crud = () => {
   const [id, setId] = useState("");
 
   const createProduct = async () => {
-    const response = await fetch("https://do-it-rho-six.vercel.app/api/products", {
+    const response = await fetch("http://localhost:3000/api/products", {
       method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
       body: JSON.stringify({
         id,
         title,
@@ -26,7 +29,7 @@ const Crud = () => {
   };
   
   const updateProduct = async () => {
-    const response = await fetch("https://do-it-rho-six.vercel.app/api/products/", {
+    const response = await fetch("http://localhost:3000/api/products/", {
       method: "PUT",
       body: JSON.stringify({ id, title, description, category, price, image }),
     });
@@ -36,7 +39,7 @@ const Crud = () => {
   };
 
   const deleteProduct = async () => {
-    const response = await fetch(`https://do-it-rho-six.vercel.app/api/products/?id=${id}`, {
+    const response = await fetch(`http://localhost:3000/api/products/?id=${id}`, {
       method: "DELETE"
     });
     const finalResponseFromApi = await response.json();
