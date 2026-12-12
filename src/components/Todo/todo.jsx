@@ -11,11 +11,30 @@ const TodoPage = () => {
     console.log(task);
   };
 
-  const addTask = () => {};
+  const addTask = (id) => {
+    if (task.trim() === "") return;
 
-  const removeTask = (id) => {};
+    const newTask = {
+      id: Date.now(),
+      task: task,
+      completed: false,
+    };
 
-  const toggleTask = (id) => {};
+    setTasksArray((prevTasks) => [...prevTasks, newTask]);
+    setTask("");
+  };
+
+  const removeTask = (id) => {
+    setTasksArray((prevTasks) => prevTasks.filter((t) => t.id !== id));
+  };
+
+  const toggleTask = (id) => {
+    setTasksArray((prevTasks) =>
+      prevTasks.map((t) =>
+        t.id === id ? { ...t, completed: !t.completed } : t,
+      ),
+    );
+  };
 
   useEffect(() => {
     if (localStorage.getItem("todoTasks") === null) return;
@@ -23,7 +42,6 @@ const TodoPage = () => {
     const dataInStorage = JSON.parse(localStorage.getItem("todoTasks"));
     if (dataInStorage.length > 0) setTasksArray(dataInStorage);
 
-    // throw new Error("სერვერთან ვერ ხდება დაკავშირება, სცადეთ მოგვიანებით!")
   }, []);
 
   useEffect(() => {
@@ -68,6 +86,5 @@ const TodoPage = () => {
     </div>
   );
 };
-
 
 export default TodoPage;
