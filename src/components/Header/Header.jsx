@@ -5,7 +5,7 @@ function Header({ navigationData }) {
   console.log(navigationData);
   return (
     <header className={styles.headerCont}>
-      <Link href="/aboutme" className={`${styles.navItem} ${styles.logo}`}>
+      <Link href="/about me" className={`${styles.navItem} ${styles.logo}`}>
         CodeIT
       </Link>
       <nav className={styles.navCont}>

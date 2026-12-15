@@ -20,29 +20,30 @@ export const metadata = {
 
 const linksArray = [
   {
-    title: "Main",
+    title: " HOME",
     path: "/",
   },
   {
-    title: "About",
+    title: "ABOUT",
     path: "/about",
   },
+  // {
+  //   title: "Test page",
+  //   path: "/test-page",
+  // },
+
   {
-    title: "Test page",
-    path: "/test-page",
+    title: "SHOP",
+    path: "/products",
   },
   {
     title: "Todo App",
     path: "/todo",
   },
-  {
-    title: "Products",
-    path: "/products",
-  },
-  {
-    title: "CRUD",
-    path: "/crud",
-  }
+  // {
+  //   title: "CRUD",
+  //   path: "/crud",
+  // }
 ];
 
 export default function RootLayout({ children }) {
