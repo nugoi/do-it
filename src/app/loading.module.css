@@ -1,5 +1,7 @@
 .loaderCont {
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   height: 100vh;}
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+}

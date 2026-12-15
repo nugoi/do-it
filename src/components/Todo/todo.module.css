@@ -39,6 +39,7 @@
 }
 
 .rmBtn {
+  color: #888;
   border-radius: 60%;
   border: none;
   padding: 10px 15px;
@@ -51,4 +52,10 @@
 
 .done {
   text-decoration: line-through;
+  color: #999
+}
+
+.inputField {
+  flex: 2;
+  padding: 3% 4%;
 }
