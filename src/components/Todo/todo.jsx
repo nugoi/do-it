@@ -58,9 +58,11 @@ const TodoPage = () => {
       <div className={styles.inputCont}>
         <input
           type="text"
+          placeholder="write a new Task"
           onChange={onChange}
           value={task}
           onKeyDown={onKeyDown}
+          className={styles.inputField}
         />
         <button onClick={addTask}>Add Task</button>
       </div>
