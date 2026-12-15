@@ -14,13 +14,14 @@ export default function Home() {
           Explore Products
         </Link>
       </section>
+      <hr></hr>
 
       <section className={styles.feat}>
         <h2>What Can You Do?</h2>
 
         <div className={styles.cards}>
           <div className={styles.card}>
-            <h3>Products</h3>
+            <h3>SHOP</h3>
             <p>Explore our collection of products and view their details.</p>
             <Link href="/products">View Products </Link>
           </div>
@@ -32,15 +33,15 @@ export default function Home() {
           </div>
 
           <div className={styles.card}>
-            <h3>CRUD</h3>
+            <h3>ABOUT</h3>
             <p>
-              Create, update and delete products using our management system.
+              Learn more about our company and the technologies we use.
             </p>
-            <Link href="/crud">Manage Products</Link>
+            <Link href="/about">About Us</Link>
           </div>
         </div>
       </section>
-
+      <hr></hr>
       <section className={styles.about}>
         <h2>Why CodeIT?</h2>
         <p>
@@ -52,6 +53,7 @@ export default function Home() {
           Learn More About Us
         </Link>
       </section>
+      <hr></hr>
     </main>
   );
 }

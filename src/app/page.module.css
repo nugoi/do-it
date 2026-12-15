@@ -5,7 +5,7 @@
 }
 
 .hero {
-  background: #dfdfdf;
+  background: #f5f5f5;
   text-align: center;
   padding: 100px 20px;
 }
@@ -85,6 +85,10 @@
 .card a {
   color: #000000;
   font-weight: bold;
+  text-decoration: none;
+}
+
+.card link{
   text-decoration: none;
 }
 
