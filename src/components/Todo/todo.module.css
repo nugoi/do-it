@@ -52,10 +52,16 @@
 
 .done {
   text-decoration: line-through;
-  color: #999
+  color: #999;
 }
 
 .inputField {
   flex: 2;
   padding: 3% 4%;
+}
+.taskCount {
+  width: 80%;
+  margin-bottom: 15px;
+  color: #888;
+  font-size: 14px;
 }

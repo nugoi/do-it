@@ -1,60 +1,67 @@
+
 .mainCont {
+  width: 90%;
   max-width: 1000px;
-  margin: 50px auto;
+  margin: 60px auto;
   padding: 40px;
-  background-color: #ffffff;
+  background: #fff;
   color: #333;
   font-family: Arial, sans-serif;
-  line-height: 1.7;
+  line-height: 1.8;
 }
 
 .mainCont h1 {
   text-align: center;
-  font-size: 42px;
-  color: #000000;
-  margin-bottom: 30px;
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #111;
+  margin-bottom: 35px;
 }
 
 .mainCont h2 {
-  font-size: 25px;
-  color: #000000;
-  margin-top: 30px;
-  margin-bottom: 12px;
-  border-bottom: 2px solid #000000;
-  padding-bottom: 8px;
+  font-size: 23px;
+  font-weight: 500;
+  color: #222;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 10px;
 }
 
 .mainCont p {
-  font-size: 17px;
-  margin-bottom: 15px;
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 18px;
 }
 
 .mainCont ul {
-  padding-left: 30px;
-  margin-bottom: 20px;
+  padding-left: 25px;
+  margin-bottom: 25px;
 }
 
 .mainCont li {
-  font-size: 17px;
-  margin-bottom: 8px;
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
 }
 
 .mainCont li::marker {
-  color: #000000;
+  color: #222;
 }
 
 @media (max-width: 768px) {
   .mainCont {
-    margin: 20px auto;
-    padding: 20px;
+    margin: 30px auto;
+    padding: 20px 10px;
   }
 
   .mainCont h1 {
-    font-size: 32px;
+    font-size: 29px;
   }
 
   .mainCont h2 {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .mainCont p,

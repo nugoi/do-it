@@ -1,39 +1,59 @@
-.productCard {
-  max-width: 250px;
-  padding: 12px;
-  border: 1px solid #333;
-  border-radius: 14px;
-  overflow: hidden;
-  background: #b5b5b5;
-  transition: border-color 0.3s ease, transform 0.3s ease;
-}
-
-.productCard:hover {
-  transform: translateY(-4px);
-}
-
-.productImage {
+.mainCont {
   width: 100%;
-  height: 250px;
-  object-fit: cover;
-  border: 1px solid #444;
-  border-radius: 10px;
-  display: block;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 25px;
 }
 
-.infoCont {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  color: white;
-  margin-top: 10px;
+.heading {
+  text-align: center;
+  margin-bottom: 45px;
 }
 
-.infoCont h3 {
+.smallTitle {
+  color: #888;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.heading h1 {
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #222;
+}
+
+.description {
+  color: #888;
   font-size: 15px;
+  margin-top: 15px;
 }
 
-.infoCont span {
-  font-weight: bold;
+.productListCont {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  margin: 50px 0;
+}
+
+@media (max-width: 600px) {
+  .mainCont {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .heading h1 {
+    font-size: 28px;
+  }
+
+  .productListCont {
+    gap: 15px;
+  }
 }
