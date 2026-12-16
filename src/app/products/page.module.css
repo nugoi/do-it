@@ -1,18 +1,41 @@
 .mainCont {
-  max-width: var(--global-max-width);
   width: 100%;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 0 25px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  h1 {
-    text-align: center;
-  }
+}
+
+.mainCont h1 {
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #222;
+  text-align: center;
 }
 
 .productListCont {
+  width: 100%;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 30px;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+  .mainCont {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .mainCont h1 {
+    font-size: 25px;
+  }
+
+  .productListCont {
+    gap: 15px;
+  }
 }

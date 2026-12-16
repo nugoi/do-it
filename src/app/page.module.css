@@ -1,94 +1,74 @@
+
 .mainCont {
   width: 100%;
   color: #333;
   font-family: Arial, sans-serif;
 }
 
-.hero {
+.hero, .about {
   background: #f5f5f5;
   text-align: center;
-  padding: 100px 20px;
+  padding: 70px 20px;
 }
 
 .hero h1 {
-  font-size: 50px;
-  color: #000000;
+  font-size: 45px;
   margin-bottom: 20px;
 }
 
-.hero p {
-  font-size: 20px;
-  margin-bottom: 35px;
+.hero p, .about p {
+  font-size: 17px;
   line-height: 1.6;
+  margin: 0 auto 30px;
 }
 
-.mainBtn {
+.mainBtn, .aboutBtn {
   display: inline-block;
-  background: #ffffff;
-  color: #333;
-  padding: 15px 30px;
+  background: #222;
+  color: white;
+  padding: 13px 25px;
   text-decoration: none;
-  border-radius: 8px;
-  font-weight: bold;
-  transition: 0.3s;
 }
 
-.mainBtn:hover {
-  background: #d4bd00;
-  transform: translateY(-3px);
+.mainBtn:hover, .aboutBtn:hover {
+  background: #666;
 }
 
 .feat {
-  padding: 60px 30px;
+  padding: 60px 20px;
   text-align: center;
 }
 
-.feat h2,
-.about h2 {
-  font-size: 32px;
-  margin-bottom: 35px;
-  color: #000000;
+.feat h2, .about h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
 }
 
 .cards {
   display: flex;
   justify-content: center;
-  align-items: stretch;
-  gap: 25px;
   flex-wrap: wrap;
+  gap: 20px;
 }
 
 .card {
-  background: #fff;
-  border: 2px solid #000000;
-  border-radius: 12px;
-  padding: 30px 20px;
   width: 260px;
-  transition: 0.3s;
-}
-
-.card:hover {
-  transform: translateY(-8px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  padding: 25px;
+  border: 1px solid #ddd;
 }
 
 .card h3 {
-  font-size: 24px;
   margin-bottom: 15px;
 }
 
 .card p {
   line-height: 1.6;
-  margin-bottom: 20px;
+  margin-bottom: 15px;
 }
 
 .card a {
-  color: #000000;
+  color: #222;
   font-weight: bold;
-  text-decoration: none;
-}
-
-.card link{
   text-decoration: none;
 }
 
@@ -96,54 +76,17 @@
   text-decoration: underline;
 }
 
-.about {
-  background: #dfdfdf;
-  text-align: center;
-  padding: 60px 25px;
-}
-
 .about p {
   max-width: 650px;
-  margin: 0 auto 30px;
-  font-size: 17px;
-  line-height: 1.7;
-}
-
-.aboutBtn {
-  display: inline-block;
-  background: #dbdbdb;
-  color: #000000;
-  padding: 13px 25px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.aboutBtn:hover {
-  background: #d4bd00;
 }
 
 @media (max-width: 768px) {
-  .hero {
-    padding: 65px 20px;
-  }
-
   .hero h1 {
-    font-size: 34px;
+    font-size: 32px;
   }
 
-  .hero p {
-    font-size: 17px;
-  }
-
-  .features {
-    padding: 40px 20px;
-  }
-
-  .features h2,
-  .about h2 {
-    font-size: 26px;
+  .feat h2, .about h2 {
+    font-size: 24px;
   }
 
   .cards {

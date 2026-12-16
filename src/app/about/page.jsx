@@ -18,13 +18,13 @@ const About = () => {
       </p>
 
       <h2>Our Features</h2>
-      {/* <ul>
+      <ul>
         <li>Browse a collection of products.</li>
         <li>View detailed product information.</li>
         <li>Add, update, and delete products.</li>
         <li>Manage tasks using our Todo App.</li>
         <li>Simple and easy-to-use navigation.</li>
-      </ul> */}
+      </ul>
 
       <h2>Our Goal</h2>
       <p>

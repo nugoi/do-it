@@ -1,25 +1,25 @@
+
 .mainCont {
   min-height: 90vh;
   display: flex;
   align-items: center;
+  padding: 40px 20px;
 }
 
 .productCont {
   width: 100%;
-  max-width: var(--global-max-width);
+  max-width: 1100px;
   margin: 0 auto;
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 50px;
   padding: 30px;
 }
 
 .imgCont {
   width: 50%;
-  padding: 12px;
-  border: 1px solid #444;
-  border-radius: 20px;
-  background: #181818;
+  padding: 15px;
+  background: #f5f5f5;
   overflow: hidden;
 }
 
@@ -28,40 +28,46 @@
   height: auto;
   display: block;
   object-fit: contain;
-  border-radius: 12px;
 }
 
 .productInfoCont {
   width: 50%;
   padding: 25px;
-  border: 1px solid #444;
-  border-radius: 20px;
-  background: #181818;
-  color: white;
+  color: #222;
 }
 
 .productInfoCont h2 {
-  color: white;
+  color: #222;
+  font-size: 32px;
+  font-weight: 500;
+  margin-bottom: 20px;
 }
 
 .productInfoCont p {
-  color: #cccccc;
-  line-height: 1.6;
+  color: #777;
+  line-height: 1.8;
+  margin-bottom: 25px;
 }
 
 .productInfoCont span {
-  color: white;
-  font-weight: 800;
-  font-size: 42px;
+  color: #111;
+  font-weight: 700;
+  font-size: 32px;
 }
 
 @media (max-width: 637px) {
   .productCont {
     flex-direction: column;
+    gap: 25px;
+    padding: 15px;
   }
 
   .imgCont,
   .productInfoCont {
-    width: 90%;
+    width: 100%;
+  }
+
+  .productInfoCont h2 {
+    font-size: 25px;
   }
 }

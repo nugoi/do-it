@@ -67,6 +67,9 @@ const TodoPage = () => {
         <button onClick={addTask}>Add Task</button>
       </div>
       <ol className={styles.listCont}>
+        <p className={styles.taskCont}>
+          {tasksArray.filter((t) => !t.completed).lenght}tasks remaining
+        </p>
         {tasksArray.map((t, index, array) => {
           return (
             <div key={t.id} className={styles.taskCont}>
